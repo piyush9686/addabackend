@@ -47,7 +47,9 @@ const orderSchema = new mongoose.Schema(
     orderStatus: {
       type: String,
       default: "Processing"
-    }
+    },
+    razorpayOrderId: String,
+    razorpayPaymentId: String
   },
   { timestamps: true }
 );
