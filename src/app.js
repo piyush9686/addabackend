@@ -9,11 +9,7 @@ dotenv.config({
   path: "./.env"
 });
 app.use(cors({
-<<<<<<< HEAD
     origin:process.env.CORS_ORIGIN,
-=======
-    origin:process.env.CORS_ORIGIN ,
->>>>>>> 6bad2cd (fix)
     credentials:true
 }))
 
