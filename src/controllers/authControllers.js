@@ -86,7 +86,7 @@ export const googleAuth = async (req, res) => {
     // ✅ generate JWT
     const jwtToken = jwt.sign(
       { id: user._id },
-      process.env.JWT_SECRET,
+      process.env.ACCESS_TOKEN_SECRET,
       { expiresIn: "7d" }
     );
 
